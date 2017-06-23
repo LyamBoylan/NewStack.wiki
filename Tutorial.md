@@ -3,14 +3,15 @@
     N10^4 ɃxϵP Ƀx-1ϵ□
 *A NewStack program that finds all primes that are one greater than all perfect squares less than or equal to 10000.*
 
-> Contents:
-  1. [The duo] 
-  2. [Program structure]
-  3. [The basics]
-
-[The duo] https://github.com/LyamBoylan/NewStack/wiki/Tutorial#the-duo
-
-[The duo]
+**Contents:***
+* [The duo](#1-the-duo)  
+* [Program structure](#2-program-structure)  
+* [The basics](#3-the-basics)  
+* [The append function](#the-append-function-)  
+     [Simple formulaic inputs](#simple-formulaic-inputs)  
+     [Complex numbers](#complex-numbers)  
+     [Arrays](#arrays)  
+     [Constants](#constants)  
 
 ## 1. The duo
 
@@ -32,13 +33,13 @@ Unless otherwise specified, at the end of every program the stack is printed int
 
 The best way to learn is through example. So let's go through how NewStack deals with numbers. As you'll figure out, every function has a specific **indicator** (*essentially it's function name*). This is always a **single character**. Some functions have a specific **closing indicator** as well. The rest use whitespace, or a pipe `|` to indicate **closure**.
 
-**The append function `[`**
+### The append function `[`
 
 To add a number to your stack (your number work space), start with the append function indicator `[` then add your desired number (ex. 378, -10, .32). Now add the closing indicator `]`. You're program should look something like this:
 `[-10]`
 When this program is run, it adds the value `-10` to the stack. And after it's finished parsing the stack will be returned. Since we have nothing else in the stack, our program outputs `-10`.
 
-**Simple formulaic inputs**
+### Simple formulaic inputs
 
 What if you want to input a number **too complex** to hard-write in? Fortunately, you can input numbers with **operations** as well. For example, here are a few programs and their outputs:
 
@@ -52,7 +53,7 @@ What if you want to input a number **too complex** to hard-write in? Fortunately
 
 Here, we see the the **division** operator `/` outputs an **integer** when not dealing with **floating-point** numbers.
 
-**Complex numbers**
+### Complex numbers
 
 Like most languages, NewStack receives and computes the **imaginary** number *i* as `j`. NewStack treat's `j` the same way it would treat any other **constant**. 
 
@@ -62,7 +63,7 @@ Like most languages, NewStack receives and computes the **imaginary** number *i*
 
 `1j` is the computer's way of interpreting *i*.
 
-**Arrays**
+### Arrays
 
 Appending **multiple numbers** to the stack is just as simple as adding **commas**.
 
@@ -75,7 +76,7 @@ Functions like this can be used as many times as you want, often between other f
     [1,2,3,4][5,6,7]      >> 1, 2, 3, 4, 5, 6, 7
     [1][2][3][4][5][6][7] >> 1, 2, 3, 4, 5, 6, 7
   
-**Constants**
+### Constants
 
 NewStack includes many constants represented by **non-ASCII** characters. They're treated just as any other number would. Here are some examples of constants.
 
