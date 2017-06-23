@@ -96,7 +96,7 @@ Symbol|Value
 
 ## 4. More complicated inputs
 
-So far any number is quite easy to add. Though sometimes one might want to add a lot of numbers (perhaps even thousands or more). That's where range functions come in. Ranges are like the append function, but for many numbers and sequences at a time. There are three main ranges:
+So far any number is quite easy to add. Though sometimes one might want to add a lot of numbers (perhaps even **thousands** or more). That's where **range functions** come in. Ranges are like the **append function**, but for many numbers and sequences at a time. There are **three** main ranges:
 
 Symbol|Range
 ------|--------
@@ -106,26 +106,26 @@ Symbol|Range
 `R`|Custom range (excluding upper bound).
 `Ṛ`|Custom range (including upper bound).
 
-Let's say we want to add the first 100 natural numbers to the stack. What we do is type in `N`, then the desired amount of natural numbers needed (in this case, `100`). Since a range is it's own function, we don't need to put the append function `[` before it.
+Let's say we want to add the first 100 **natural numbers** to the stack. What we do is type in `N`, then the desired amount of natural numbers needed (in this case, `100`). Since a range is it's own **function**, we don't need to put the append function `[` before it.
 
     N100 >> 1, 2, 3, 4, ... 99, 100
     Ṇ100 >> 0, 1, 2, 3, ... 99, 100
 
-The integer range works almost exactly the same, except it takes two inputs (separated by commas).
+The **integer range** works almost exactly the same, except it takes **two inputs** (separated by commas).
 
     Z-3,2 >> -3, -2, -1, 0, 1, 2
 
-Lastly, The custom range works on a similar basis as the integer range, except with a third input. This third input is the step between the lower and upper bound.
+Lastly, The **custom range** works on a similar basis as the integer range, except with a **third input**. This third input is the **increment** between the _lower_ and _upper_ bound.
 
     R0,1,.25 >> 0, 0.25, 0.5, 0.75
     Ṛ0,1,.25 >> 0, 0.25, 0.5, 0.75, 1
 
-Keep in mind the closing indicator for range functions are whitespace (or a pipe `p`). So if you have any functions after that, make sure the closing indicator is included at the end.
+Keep in mind the **closing indicator** for range functions is some sort of **whitespace** (or a pipe `p`). So if you have any functions after that, make sure the closing indicator is **included** at the end.
 
     N3 Z-1,1 >> 1, 2, 3, -1, 0, 1 
     N3|Z-1,1 >> 1, 2, 3, -1, 0, 1 
     N3Z-1,1  >> NO CLOSURE ERROR
 
-**end of page 1, [page 2]**
+*end of page 1, see [page 2]*
 
-[page 2] https://github.com/LyamBoylan/NewStack/wiki/Tutorial_2
+ [page 2]: https://github.com/LyamBoylan/NewStack/wiki/Tutorial-2
