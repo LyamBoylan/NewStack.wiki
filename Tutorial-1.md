@@ -1,7 +1,13 @@
 # NewStack Tutorial (page 1)
 
+[page 2]
+
+***
+
     N10^4 ɃxϵP Ƀx-1ϵ□
 *A NewStack program that finds all primes that are one greater than all perfect squares less than or equal to 10000.*
+
+***
 
 **Contents:**
 * [The duo](#1-the-duo)  
