@@ -12,13 +12,13 @@
 **Contents:**
 * [The duo](#1-the-duo)  
 * [Program structure](#2-program-structure)  
-* [The basics](#3-the-basics)  
+* [Inputs](#3-inputs)  
   * [The append function](#the-append-function-)
   * [Simple formulaic inputs](#simple-formulaic-inputs)  
   * [Complex numbers](#complex-numbers)  
   * [Arrays](#arrays)  
   * [Constants](#constants)  
-* [More complicated inputs](#4-more-complicated-inputs)
+* [Ranges](#4-ranges)
 
 ## 1. The duo
 
@@ -36,7 +36,7 @@ For the most part, a NewStack program can fit into a single line of code, and of
 
 Unless otherwise specified, at the end of every program the stack is printed into the **console**. If only one **element** is left in the stack, just that element will be printed.
 
-## 3. The basics
+## 3. Inputs
 
 The best way to learn is through example. So let's go through how NewStack deals with numbers. As you'll figure out, every function has a specific **indicator** (*essentially it's function name*). This is always a **single character**. Some functions have a specific **closing indicator** as well. The rest use whitespace, or a pipe `|` to indicate **closure**.
 
@@ -100,7 +100,7 @@ Symbol|Value
     [π,½τ,2η] >> 3.14159..., 3.14159..., 3.14159...
     [∞,ε,∞ε]  >> 10000..., 0.00000..., 1
 
-## 4. More complicated inputs
+## 4. Ranges
 
 So far any number is quite easy to add. Though sometimes one might want to add a lot of numbers (perhaps even **thousands** or more). That's where **range functions** come in. Ranges are like the **append function**, but for many numbers and sequences at a time. There are **three** main ranges:
 
