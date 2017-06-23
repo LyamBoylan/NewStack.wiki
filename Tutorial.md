@@ -4,10 +4,11 @@
 *A NewStack program that finds all primes that are one greater than all perfect squares less than or equal to 10000.*
 
 > Contents:
-  1. [The duo] https://github.com/LyamBoylan/NewStack/wiki/Tutorial#the-duo
+  1. [The duo] 
   2. [Program structure]
   3. [The basics]
 
+[The duo] https://github.com/LyamBoylan/NewStack/wiki/Tutorial#the-duo
 
 [The duo]
 
