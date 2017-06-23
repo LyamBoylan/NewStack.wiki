@@ -1,6 +1,6 @@
-Welcome to the world of NewStack!
+# Welcome to the world of NewStack!
 
-Want to learn how to program in NS? Visit the [tutorial].
+**Want to learn how to program in NS? Visit the [tutorial].**
 
 # What is NewStack?
 
