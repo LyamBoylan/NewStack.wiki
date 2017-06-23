@@ -1,4 +1,4 @@
-# NewStack tutorial
+# NewStack Tutorial (page 1)
 
     N10^4 ɃxϵP Ƀx-1ϵ□
 *A NewStack program that finds all primes that are one greater than all perfect squares less than or equal to 10000.*
@@ -12,6 +12,7 @@
   * [Complex numbers](#complex-numbers)  
   * [Arrays](#arrays)  
   * [Constants](#constants)  
+* [More complicated inputs](#4-more-complicated-inputs)
 
 ## 1. The duo
 
@@ -35,7 +36,7 @@ The best way to learn is through example. So let's go through how NewStack deals
 
 ### The append function `[`
 
-To add a number to your stack (your number work space), start with the append function indicator `[` then add your desired number (ex. 378, -10, .32). Now add the closing indicator `]`. You're program should look something like this:
+To add a number to your stack (your number work space), start with the append function indicator `[` then add your desired number (ex. `378`, `-10`, or `.32`). Now add the closing indicator `]`. You're program should look something like this:
 `[-10]`
 When this program is run, it adds the value `-10` to the stack. And after it's finished parsing the stack will be returned. Since we have nothing else in the stack, our program outputs `-10`.
 
@@ -78,7 +79,7 @@ Functions like this can be used as many times as you want, often between other f
   
 ### Constants
 
-NewStack includes many constants represented by **non-ASCII** characters. They're treated just as any other number would. Here are some examples of constants.
+NewStack includes many constants represented by **non-ASCII** characters. They're treated just as any other number would. Here are some of the built-in constants and their examples.
 
 Symbol|Value
 ------|--------
@@ -90,7 +91,41 @@ Symbol|Value
 `ε`|Epsilon; a very small number.
 `½`|0.5; one half.
 
-Here are some examples in use:
-
     [π,½τ,2η] >> 3.14159..., 3.14159..., 3.14159...
     [∞,ε,∞ε]  >> 10000..., 0.00000..., 1
+
+## 4. More complicated inputs
+
+So far any number is quite easy to add. Though sometimes one might want to add a lot of numbers (perhaps even thousands or more). That's where range functions come in. Ranges are like the append function, but for many numbers and sequences at a time. There are three main ranges:
+
+Symbol|Range
+------|--------
+`N`|Natural number range (excluding zero).
+`Ṇ`|Natural number range (including zero).
+`Z`|Integer range.
+`R`|Custom range (excluding upper bound).
+`Ṛ`|Custom range (including upper bound).
+
+Let's say we want to add the first 100 natural numbers to the stack. What we do is type in `N`, then the desired amount of natural numbers needed (in this case, `100`). Since a range is it's own function, we don't need to put the append function `[` before it.
+
+    N100 >> 1, 2, 3, 4, ... 99, 100
+    Ṇ100 >> 0, 1, 2, 3, ... 99, 100
+
+The integer range works almost exactly the same, except it takes two inputs (separated by commas).
+
+    Z-3,2 >> -3, -2, -1, 0, 1, 2
+
+Lastly, The custom range works on a similar basis as the integer range, except with a third input. This third input is the step between the lower and upper bound.
+
+    R0,1,.25 >> 0, 0.25, 0.5, 0.75
+    Ṛ0,1,.25 >> 0, 0.25, 0.5, 0.75, 1
+
+Keep in mind the closing indicator for range functions are whitespace (or a pipe `p`). So if you have any functions after that, make sure the closing indicator is included at the end.
+
+    N3 Z-1,1 >> 1, 2, 3, -1, 0, 1 
+    N3|Z-1,1 >> 1, 2, 3, -1, 0, 1 
+    N3Z-1,1  >> NO CLOSURE ERROR
+
+**end of page 1, [page 2]**
+
+[page 2] https://github.com/LyamBoylan/NewStack/wiki/Tutorial_2
