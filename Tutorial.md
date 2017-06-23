@@ -3,15 +3,15 @@
     N10^4 ɃxϵP Ƀx-1ϵ□
 *A NewStack program that finds all primes that are one greater than all perfect squares less than or equal to 10000.*
 
-**Contents:***
+**Contents:**
 * [The duo](#1-the-duo)  
 * [Program structure](#2-program-structure)  
 * [The basics](#3-the-basics)  
-* [The append function](#the-append-function-)  
-     [Simple formulaic inputs](#simple-formulaic-inputs)  
-     [Complex numbers](#complex-numbers)  
-     [Arrays](#arrays)  
-     [Constants](#constants)  
+  * [The append function](#the-append-function-)
+  * [Simple formulaic inputs](#simple-formulaic-inputs)  
+  * [Complex numbers](#complex-numbers)  
+  * [Arrays](#arrays)  
+  * [Constants](#constants)  
 
 ## 1. The duo
 
@@ -55,7 +55,7 @@ Here, we see the the **division** operator `/` outputs an **integer** when not d
 
 ### Complex numbers
 
-Like most languages, NewStack receives and computes the **imaginary** number *i* as `j`. NewStack treat's `j` the same way it would treat any other **constant**. 
+Like most languages, NewStack receives and computes the **imaginary** number *i* as `j`. NewStack treats `j` the same way it would treat any other **constant**. 
 
     [j]   >> 1j
     [1-j] >> 1-1j
@@ -89,3 +89,8 @@ Symbol|Value
 `∞`|Infinity; a very large number.
 `ε`|Epsilon; a very small number.
 `½`|0.5; one half.
+
+Here are some examples in use:
+
+    [π,½τ,2η] >> 3.14159..., 3.14159..., 3.14159...
+    [∞,ε,∞ε]  >> 10000..., 0.00000..., 1
