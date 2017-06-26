@@ -20,6 +20,9 @@ To learn more about them, visit the [tutorial].
 
 ***
 ## Constants
+
+These are all the constants that are manipulated and registered by the NewStack language.
+
 Symbol|Name|Value|Etymology
 ------|----|-----|---------
 `j`|Imaginary unit|*i*|Common Computational *i*
@@ -34,8 +37,13 @@ Symbol|Name|Value|Etymology
 `L`|Stack length|Current length of stack|L as in Length
 `ᵢ`|Input|User's input|i as in input
 `x`|variable|Current variable|Common variable symbol
+
+*If you have a suggestion, feel free to contact me.*
+
 ***
 ## Basic functions
+
+These are functions commonly used in NewStack.
 
 Symbol|Function|Closure|Input|Example|Etymology|Use
 ------|--------|-------|-----|-------|---------|---
@@ -56,6 +64,8 @@ Symbol|Function|Closure|Input|Example|Etymology|Use
 ***
 ## Printing
 
+At the end of every program, NewStack prints the stack. *Hostile* print functions stop this from happening. *Neutral* functions don't.
+
 Symbol|Print type|Closure|Input|Example|Etymology|Use
 ------|--------|-------|-----|-------|---------|---
 `Ƥ`|Hostile number|`Ƥ`|`ƤaƤ`|`Ƥ22Ƥ`|P as in Print|Print `a`, and disable final print
@@ -69,7 +79,11 @@ Symbol|Print type|Closure|Input|Example|Etymology|Use
 
 ## Ranges and sets
 
+Ranges and sets are ways to append large repetitious values, or test what numbers fall into these sets.
+
 ### Ranges
+
+Ranges are functions that append an arbitrary amount of numbers from a set to the stack.
 
 Symbol|Function|Closure|Input|Example|Etymology|Use
 ------|--------|-------|-----|-------|---------|---
@@ -81,6 +95,8 @@ Symbol|Function|Closure|Input|Example|Etymology|Use
 `r`|Random range|` `|`ra,b,c` or `ra,c`|`r10`|r as in random|Appends `a` random integers from `b` to `c`
 
 ### Sets
+
+Sets are used for boolean values; to test if a number is an element of such set.
 
 Symbol|Set|Etymology|Containment
 ------|---|---------|-----------
@@ -95,6 +111,8 @@ Symbol|Set|Etymology|Containment
 
 ## Loops and statements
 
+Loops and statements are chunks of code that run in ways defined by their input.
+
 Symbol|Statement|Closure|Input|Example|Etymology|Use
 ------|--------|-------|-----|-------|---------|---
 `Ī`|If statement|`Ɨ`|`Ī~boolean~{~code~Ɨ`|`Īx>2{[1]Ɨ`|I as in If|Runs `code` if `boolean` is true
@@ -103,6 +121,8 @@ Symbol|Statement|Closure|Input|Example|Etymology|Use
 `Ẇ`|Do while loop|`Ṁ`|`Ẇ~boolean~{~code~Ṁ`|`ẆL<10{[1]Ṁ`|W as in while|Runs `code` until `boolean` is false
 
 ## Numerical functions
+
+Numerical functions define mathematical functions that take an input of 1 or more numbers (and formulas). They are treated as numbers once computed.
 
 *All functions have a closure of* `}`
 
