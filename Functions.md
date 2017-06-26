@@ -12,7 +12,7 @@ Symbol|Name|Value|Etymology
 `∞`|Infinity|100000...|Infinity symbol
 `ε`|Epsilon|0.00000...1|Symbol for infinitesimal
 `½`|One half|0.5|Fraction
-`e`|euler's constant|2.71828...|Symbol for e
+`e`|Euler's constant|2.71828...|Symbol for e
 `½`|One half|0.5|Fraction
 `φ`|Golden ratio or phi|1.61803...|Symbol for phi
 `L`|Stack length|Current length of stack|L as in Length
@@ -49,7 +49,7 @@ Symbol|Function|Closure|Input|Example|Etymology|Use
 `Z`|Integer range|` `|`Za,b`|`Z3,9`|Integer set symbol|Appends the integers `a` to `b`
 `R`|Exclusive range|` `|`Ra,b,c`|`R0,1,0.1`|R as in Range|Appends the numbers `a` to `b-c` with step `c`
 `Ṛ`|Inclusive range|` `|`Ra,b,c`|`R0,1,0.1`|R as in Range|Appends the numbers `a` to `b` with step `c`
-`r`|Random range|` `|`ra,b` or `ra,b,c`|`r10`|r as in random|Appends `a` random integers from `b` to `c`
+`r`|Random range|` `|`ra,b,c` or `ra,c`|`r10`|r as in random|Appends `a` random integers from `b` to `c`
 
 ### Sets
 
@@ -61,3 +61,36 @@ Symbol|Set|Etymology|Containment
 `P`|Prime set|P as in Prime|All prime numbers
 `□`|Square set|Geometric|All square numbers
 `S`|Stack set|S as in Stack|All numbers in the stack
+
+***
+
+## Loops and statements
+
+Symbol|Statement|Closure|Input|Example|Etymology|Use
+------|--------|-------|-----|-------|---------|---
+`Ī`|If statement|`Ɨ`|`Ī~boolean~{~code~Ɨ`|`Īx>2{[1]Ɨ`|I as in If|Runs `code` if `boolean` is true
+`F`|For loop|`Ⅎ`|`Fa{~code~Ⅎ`|`F10{[1]Ⅎ`|F as in for|Runs `code` for `a` iterations
+`W`|While loop|`M`|`W~boolean~{~code~M`|`WL<10{[1]M`|W as in while|Runs `code` forever while `boolean` is true
+`Ẇ`|Do while loop|`Ṁ`|`Ẇ~boolean~{~code~Ṁ`|`ẆL<10{[1]Ṁ`|W as in while|Runs `code` until `boolean` is false
+
+## Numerical functions
+
+*All functions have a closure of* `}`
+
+Symbol|Function|Input|Example|Etymology|Use
+------|--------|-----|-------|---------|---
+`I`|Element at|`Ia}`|`I2}`|Common symbol for element|Get element at index `a`
+`i`|Index of element|`ia}`|`i2}`|Common symbol for element|Get first index of element `a`
+`!`|Factorial|`!a}`|`!3}`|Factorial symbol|Get element at index `a`
+`c`|Choose|`ca,b}`|`c7 3}`|c as in choose|`a` choose `b`
+`ʁ`|Random|`ʁa,b` or `ʁb}`|`ʁ10}`|R as in Random|Random number between `a` and `b`
+`f`|Custom function|`fa}`|`f9}`|f as in function|Custom function of `a`
+`ᴇ`|Base 10 exp|`ᴇa}`|`ᴇ2}`|Common base 10 symbol|10 to the power of `a`
+`ₑ`|Base e exp|`ₑa}`|`ₑ2}`|e as in Euler's constant|e to the power of `a`
+`√`|Root|`√a}` or `√a b}`|`√2}`|Radical symbol|Take the `b`th root of `a`
+`∂`|Derivative|`∂~formula~ a b}`|`∂x^2 1}`|Partial derivative symbol|Take the `b`th derivative of `formula` at x = `a`
+`Σ`|Summation|`Σ~formula~ a b}`|`Σx^2 0 100}`|Summation symbol|Sum from x = `a` to `b` of formula
+`∏`|Product|`∏~formula~ a b}`|`∏(1/x) 1 5}`|Product symbol|Product of from x = `a` to `b` of formula
+`∫`|Integral|`∫~formula~ a b}`|`∫x^2 0 1}`|Integral symbol|Integral of `formula` from x = `a` to `b`
+`Ẽ`|Equivalence|`Ẽ~formula1~ ~formula2~ a b}`|`Ẽ2}`|E as in equals|Find value of x = `a` where `formula1` = `formula2`
+`ₒ`|Composite|`ₒ~function of a~ b}`|`ₒ√16} 2}`|Composite function symbol|Evaluate `function` for `a` for `b` iterations
