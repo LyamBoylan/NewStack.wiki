@@ -30,7 +30,6 @@ Symbol|Name|Value|Etymology
 `ε`|Epsilon|0.00000...1|Symbol for infinitesimal
 `½`|One half|0.5|Fraction
 `e`|Euler's constant|2.71828...|Symbol for e
-`½`|One half|0.5|Fraction
 `φ`|Golden ratio or phi|1.61803...|Symbol for phi
 `L`|Stack length|Current length of stack|L as in Length
 `ᵢ`|Input|User's input|i as in input
@@ -51,7 +50,8 @@ Symbol|Function|Closure|Input|Example|Etymology|Use
 `ᴙ`|Reverse|`none`|`none`|`ᴙ`|Reverse r as in reverse|Reverses stack
 `$`|Sort|`none`|`none`|`$`|S as in Sort|Sorts stack numerically
 `O`|Operation|` `|`O~formula~`|`O2x+2 `|O as in operation|Performs operation on entire stack
-`ᵴ`|Swap|` `|`ᵴa,b`or`ᵴa,b,c,...`|`ᵴ0,8 `|s as in swap|Swaps element `a` with element `b`
+`ᵴ`|Swap|` `|`ᵴa,b` or `ᵴa,b,c,...`|`ᵴ0,8 `|s as in swap|Swaps element `a` with element `b`
+`¹`|Append 1|`none`|`none`|`¹`|1 is appended|Appends 1 to stack
 
 ***
 ## Printing
