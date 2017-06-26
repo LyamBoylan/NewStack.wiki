@@ -11,6 +11,7 @@ To learn more about them, visit the [tutorial].
 **Contents:**
 * [Constants](#constants)  
 * [Basic Functions](#basic-functions)  
+* [Printing](#printing) 
 * [Ranges and Sets](#ranges-and-sets)  
   * [Ranges](#ranges)  
   * [Sets](#sets)  
@@ -51,6 +52,18 @@ Symbol|Function|Closure|Input|Example|Etymology|Use
 `$`|Sort|`none`|`none`|`$`|S as in Sort|Sorts stack numerically
 `O`|Operation|` `|`O~formula~`|`O2x+2 `|O as in operation|Performs operation on entire stack
 `ᵴ`|Swap|` `|`ᵴa,b`or`ᵴa,b,c,...`|`ᵴ0,8 `|s as in swap|Swaps element `a` with element `b`
+
+***
+## Printing
+
+Symbol|Print type|Closure|Input|Example|Etymology|Use
+------|--------|-------|-----|-------|---------|---
+`Ƥ`|Hostile number|`Ƥ`|`ƤaƤ`|`Ƥ22Ƥ`|P as in Print|Print `a`, and disable final print
+`ƥ`|Neutral number|`ƥ`|`ƥaƥ`|`ƥ22ƥ`|P as in Print|Print `a`
+`Ṗ`|Hostile index|` `|`Ṗa`|`Ṗ2 `|P as in Print|Print element at index `a`, and disable final print
+`ṗ`|Neutral index|` `|`ṗa`|`ṗ2 `|P as in Print|Print element at index `a`
+`Ṕ`|Hostile reverse index|` `|`Ṕa`|`Ṕ2 `|P as in Print|Print element at index `a` from the back, and disable final print
+`ṕ`|Neutral reverse index|` `|`ṕa`|`ṕ2 `|P as in Print|Print element at index `a` from the back
 
 ***
 
