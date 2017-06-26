@@ -71,7 +71,7 @@ Here are functions that add or remove elements from the stack.
 
 Symbol|Function|Closure|Input|Example|Etymology|Use
 ------|--------|-------|-----|-------|---------|---
-`[`|Append|`]`|`[a] or [a,b,c,...]`|`[1,45,π]`|Array-like|Add number or list to stack
+`[`|Append|`]`|`[a]` or `[a,b,c,...]`|`[1,45,π]`|Array-like|Add number or list to stack
 `Đ`|Delete|`none`|`none`|`Đ`|D as in Delete|Clear the current stack
 `p`|Pop bottom|` `|`none` or `pa`|`p2 `|p as in pop|Pops bottom elements
 `q`|Pop top|` `|`none` or `qa`|`q2 `|Mirror of p|Pops top elements
