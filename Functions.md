@@ -21,6 +21,7 @@ To learn more about them, visit the [tutorial].
   * [Sets](#sets)  
 * [Loops and Statements](#loops-and-statements)  
 * [Numerical Functions](#numerical-functions)  
+  * [Closure-less Functions](#closure-less-functions)  
 
 ***
 ## Constants
@@ -176,7 +177,9 @@ Symbol|Function|Input|Example|Etymology|Use
 `Ẽ`|Equivalence|`Ẽ~formula1~ ~formula2~ a b}`|`Ẽ2}`|E as in equals|Find value of x = `a` where `formula1` = `formula2`
 `ₒ`|Composite|`ₒ~function of a~ b}`|`ₒ√16} 2}`|Composite function symbol|Evaluate `function` for `a` for `b` iterations
 
-### Special functions
+### Closure-less Functions
+
+Closure-less functions are functions for golfing that do not have a closing symbol. The often only take simple literal inputs.
 
 Symbol|Function|Input|Example|Etymology|Use
 ------|--------|-----|-------|---------|---
