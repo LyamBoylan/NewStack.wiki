@@ -41,7 +41,9 @@ Symbol|Name|Value|Etymology
 `φ`|Golden ratio or phi|1.61803...|Symbol for phi
 `L`|Stack length|Current length of stack|L as in Length
 `ᵢ`|Input|User's input|i as in input
-`x`|variable|Current variable|Common variable symbol
+`x`|Variable|Current variable|Common variable symbol
+`n`|0-Index|Current element's 0-based index|Common variable symbol
+`ṅ`|1-Index|Current element's 1-based index|Common variable symbol
 
 *If you have a suggestion, feel free to contact me.*
 
