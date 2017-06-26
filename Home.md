@@ -6,7 +6,7 @@
 
 # Contents
  * A comprehensive list of [functions]
- * Starters tutorial ([page 1], [page 2])
+ * Full tutorial ([page 1], [page 2])
 
 [functions]: https://github.com/LyamBoylan/NewStack/wiki/functions
 [page 1]: https://github.com/LyamBoylan/NewStack/wiki/tutorial-1
