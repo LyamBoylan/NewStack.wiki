@@ -80,6 +80,7 @@ Symbol|Function|Closure|Input|Example|Etymology|Use
 `ᵢ`|Append input|`none`|`none`|`ᵢ`|i for input|Appends user input to stack
 `:`|Factor|`none`|`none`|`:`|Used in ratios, related to factoring|Replaces each element with list of factors
 `Y`|Split|`none`|`none`|`Y`|Geometric split|Replaces each element with list of digits
+`©`|Duplicate|`none`|`none`|`©`|c as in copy(right)|Duplicates stack
 
 ### Reducers
 
