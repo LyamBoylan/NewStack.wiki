@@ -181,3 +181,4 @@ Symbol|Function|Input|Example|Etymology|Use
 Symbol|Function|Input|Example|Etymology|Use
 ------|--------|-----|-------|---------|---
 `s`|Simplified element at|`sa`|`s2`|S for simple, and stack|Get element at index `a` (literal integers only!)
+`ƨ`|Reversed simplified element at|`ƨa`|`ƨ2`|S for simple, and stack|Get element at index `a` from the back (literal integers only!)
