@@ -79,7 +79,7 @@ Symbol|Function|Closure|Input|Example|Etymology|Use
 `Ƀ`|Boolean test|` `|`Ƀ~boolean~`|`Ƀx<2`|B as in Boolean|Removes each element `x` if it does not satisfy the `boolean`
 `ᵢ`|Append input|`none`|`none`|`ᵢ`|i for input|Appends user input to stack
 `:`|Factor|`none`|`none`|`:`|Used in ratios, related to factoring|Replaces each element with list of factors
-`Y`|Split|`none`|`none`|`Y`|Geometric split|Appends user input to stack|Replaces each element with list of digits
+`Y`|Split|`none`|`none`|`Y`|Geometric split|Replaces each element with list of digits
 
 ### Reducers
 
