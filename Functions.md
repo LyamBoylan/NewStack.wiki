@@ -77,6 +77,7 @@ Symbol|Function|Closure|Input|Example|Etymology|Use
 `q`|Pop top|` `|`none` or `qa`|`q2 `|Mirror of p|Pops top elements
 `¹`|Append 1|`none`|`none`|`¹`|1 is appended|Appends 1 to stack
 `Ƀ`|Boolean test|` `|`Ƀ~boolean~`|`Ƀx<2`|B as in Boolean|Removes each element `x` if it does not satisfy the `boolean`
+`ᵢ`|Append input|`none`|`none`|`ᵢ`|i for input|Appends user input to stack
 
 ### Reducers
 
@@ -176,6 +177,7 @@ Symbol|Function|Input|Example|Etymology|Use
 `∫`|Integral|`∫~formula~ a b}`|`∫x^2 0 1}`|Integral symbol|Integral of `formula` from x = `a` to `b`
 `Ẽ`|Equivalence|`Ẽ~formula1~ ~formula2~ a b}`|`Ẽ2}`|E as in equals|Find value of x = `a` where `formula1` = `formula2`
 `ₒ`|Composite|`ₒ~function of a~ b}`|`ₒ√16} 2}`|Composite function symbol|Evaluate `function` for `a` for `b` iterations
+`;`|Greatest factor|`;a}`|`;36}`|Similar to `:`, a symbol for ratios (used in "divides boolean")|Find greatest factor of `a` (excluding `a`)
 
 ### Closure-less Functions
 
