@@ -1,6 +1,22 @@
 # Catalog of NewStack Functions
 ***
 Here you'll find every NewStack function and their symbol, etymology, input, and meaning.
+
+To learn more about them, visit the [tutorial]
+
+[tutorial]: https://github.com/LyamBoylan/NewStack/wiki/tutorial-1 
+
+***
+
+**Contents:**
+* [Constants](#constants)  
+* [Basic Functions](#basic-functions)  
+* [Ranges and Sets](#ranges-and-sets)  
+  * [Ranges](#ranges)  
+  * [Sets](#sets)  
+* [Loops and Statements](#loops-and-statements)  
+* [Numerical Functions](#numerical-functions)  
+
 ***
 ## Constants
 Symbol|Name|Value|Etymology
