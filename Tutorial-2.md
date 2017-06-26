@@ -6,9 +6,9 @@
 
 ***
 
-    [4Σ(-1)^x/(2x+1) 0 ∞]
+    [4Σ(⁻)^x÷2x⁺ 0 ∞]
 
-    Ṇ∞ O(-1)^x/(2x+1) Σ4
+    Ṇ∞ O(⁻)^x÷2x⁺ Σ4
 *Two separate NewStack programs that calculate pi with the Gregory series.*
 
 ***
