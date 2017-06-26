@@ -10,7 +10,11 @@ To learn more about them, visit the [tutorial].
 
 **Contents:**
 * [Constants](#constants)  
-* [Basic Functions](#basic-functions)  
+* [Common Functions](#common-functions)  
+  * [Transformations](#transformations)  
+  * [Stack manipulation](#stack-manipulation)  
+  * [Reducers](#reducers)  
+  * [Other functions](#other-functions)  
 * [Printing](#printing) 
 * [Ranges and Sets](#ranges-and-sets)  
   * [Ranges](#ranges)  
@@ -41,25 +45,53 @@ Symbol|Name|Value|Etymology
 *If you have a suggestion, feel free to contact me.*
 
 ***
-## Basic functions
+## Common functions
 
 These are functions commonly used in NewStack.
+
+### Transformations
+
+Below are functions that transform the stack, but do not alter the length of the stack.
+
+Symbol|Function|Closure|Input|Example|Etymology|Use
+------|--------|-------|-----|-------|---------|---
+`→`|Shift right|` `|`none` or `→a`|`→7 `|Directional|Shifts stack right `a` times
+`←`|Shift left|` `|`none` or `←a`|`←7 `|Directional|Shifts stack left `a` times
+`ᴙ`|Reverse|`none`|`none`|`ᴙ`|Reverse r as in reverse|Reverses stack
+`$`|Sort|`none`|`none`|`$`|S as in Sort|Sorts stack numerically
+`O`|Operation|` `|`O~formula~`|`O2x+2 `|O as in operation|Performs operation on entire stack
+`ᵴ`|Swap|` `|`ᵴa,b` or `ᵴa,b,c,...`|`ᵴ0,8 `|s as in swap|Swaps element `a` with element `b`
+`B`|Boolean test|` `|`B~boolean~`|`Bx<2`|B as in Boolean|Changes each element `x` to the `boolean`
+
+
+### Stack manipulation
+
+Here are functions that add or remove elements from the stack.
 
 Symbol|Function|Closure|Input|Example|Etymology|Use
 ------|--------|-------|-----|-------|---------|---
 `[`|Append|`]`|`[a] or [a,b,c,...]`|`[1,45,π]`|Array-like|Add number or list to stack
 `Đ`|Delete|`none`|`none`|`Đ`|D as in Delete|Clear the current stack
+`p`|Pop bottom|` `|`none` or `pa`|`p2 `|p as in pop|Pops bottom elements
+`q`|Pop top|` `|`none` or `qa`|`q2 `|Mirror of p|Pops top elements
+`¹`|Append 1|`none`|`none`|`¹`|1 is appended|Appends 1 to stack
+`Ƀ`|Boolean test|` `|`Ƀ~boolean~`|`Ƀx<2`|B as in Boolean|Removes each element `x` if it does not satisfy the `boolean`
+
+### Reducers
+
+Reducing functions convert the stack into one number.
+
+Symbol|Function|Closure|Input|Example|Etymology|Use
+------|--------|-------|-----|-------|---------|---
 `Σ`|Summation|`none`|`none`|`Σ`|Sum symbol|Sums the stack into one element
 `∏`|Product|`none`|`none`|`∏`|Product symbol|Multiplies entire stack
-`→`|Shift right|` `|`none` or `→a`|`→7 `|Directional|Shifts stack right `a` times
-`←`|Shift left|` `|`none` or `←a`|`←7 `|Directional|Shifts stack left `a` times
-`p`|Pop bottom|` `|`none` or `pa`|`q2 `|p as in pop|Pops bottom elements
-`q`|Pop top|` `|`none` or `qa`|`q2 `|Mirror of p|Pops top elements
-`ᴙ`|Reverse|`none`|`none`|`ᴙ`|Reverse r as in reverse|Reverses stack
-`$`|Sort|`none`|`none`|`$`|S as in Sort|Sorts stack numerically
-`O`|Operation|` `|`O~formula~`|`O2x+2 `|O as in operation|Performs operation on entire stack
-`ᵴ`|Swap|` `|`ᵴa,b` or `ᵴa,b,c,...`|`ᵴ0,8 `|s as in swap|Swaps element `a` with element `b`
-`¹`|Append 1|`none`|`none`|`¹`|1 is appended|Appends 1 to stack
+
+### Other functions
+
+Symbol|Function|Closure|Input|Example|Etymology|Use
+------|--------|-------|-----|-------|---------|---
+`E`|Edit element|` `|`Eb` or `Ea,b`|`E0,x+1 `|E as in Edit|Changes the element at index `a` to the value `b`.
+`ḟ`|Define function|` `|`ḟ~formula~`|`ḟ2x-3 `|f as in function|Changes the custom function to the desired `formula`
 
 ***
 ## Printing
@@ -143,3 +175,9 @@ Symbol|Function|Input|Example|Etymology|Use
 `∫`|Integral|`∫~formula~ a b}`|`∫x^2 0 1}`|Integral symbol|Integral of `formula` from x = `a` to `b`
 `Ẽ`|Equivalence|`Ẽ~formula1~ ~formula2~ a b}`|`Ẽ2}`|E as in equals|Find value of x = `a` where `formula1` = `formula2`
 `ₒ`|Composite|`ₒ~function of a~ b}`|`ₒ√16} 2}`|Composite function symbol|Evaluate `function` for `a` for `b` iterations
+
+### Special functions
+
+Symbol|Function|Input|Example|Etymology|Use
+------|--------|-----|-------|---------|---
+`s`|Simplified element at|`sa`|`s2`|S for simple, and stack|Get element at index `a` (literal integers only!)
