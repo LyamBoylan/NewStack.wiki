@@ -2,7 +2,7 @@
 ***
 Here you'll find every NewStack function and their symbol, etymology, input, and meaning.
 
-To learn more about them, visit the [tutorial]
+To learn more about them, visit the [tutorial].
 
 [tutorial]: https://github.com/LyamBoylan/NewStack/wiki/tutorial-1 
 
