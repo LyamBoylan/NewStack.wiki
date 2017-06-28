@@ -94,6 +94,8 @@ Symbol|Function|Closure|Input|Example|Etymology|Use
 ------|--------|-------|-----|-------|---------|---
 `Σ`|Summation|`none`|`none`|`Σ`|Sum symbol|Sums the stack into one element
 `∏`|Product|`none`|`none`|`∏`|Product symbol|Multiplies entire stack
+`m`|Minimum|`none`|`none`|`m`|m as in minimum|Gets minimum
+`ṁ`|Maximum|`none`|`none`|`ṁ`|m as in maximum|Gets maximum
 
 ### Other functions
 
