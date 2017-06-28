@@ -83,6 +83,8 @@ Symbol|Function|Closure|Input|Example|Etymology|Use
 `:`|Factor|`none`|`none`|`:`|Used in ratios, related to factoring|Replaces each element with list of factors
 `Y`|Split|`none`|`none`|`Y`|Geometric split|Replaces each element with list of digits
 `©`|Duplicate|`none`|`none`|`©`|c as in copy(right)|Duplicates stack
+`u`|Neutral unique|`none`|`none`|`u`|u as in unique|Removes duplicate numbers
+`U`|Hostile unique|`none`|`none`|`U`|U as in Unique|Keeps only unique numbers
 
 ### Reducers
 
